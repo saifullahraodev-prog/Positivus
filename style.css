@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background: #f3f3f3;
+}
+
+.main_container{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    align-content: center;
+    gap: 50px;
+}
+ul li{
+    padding-top: 10px;
+    font-size: 25px;
+}
+
+.nav_items{
+    display: flex;
+    gap: 80px;
+}
+.nav_button{
+    margin-top: 10px;
+}
+a{
+    font-size: 25px;
+    text-decoration: none;
+    padding: 20px 30px;
+    background: none;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+/* HERO SECTION CSS */
+
+.heading h1{
+    font-size: 80px;
+    width: 700px;
+    font-weight: lighter;
+}
+.Hero_container{
+    margin-top: 30px;
+    margin-left: 100px;
+    display: flex;
+}
+.hero_img img{
+    margin-right: 80px;
+    height: 550px;
+    width: 640px;
+}
+.para p{
+    width: 550px;
+    margin-top: 50px;
+    font-size: 24px;
+}
+.para button{
+    margin-top: 50px;
+    padding: 20px 30px;
+    font-size: 20px;
+    border-radius: 20px;
+    color: white;
+    background: black;
+}
+.logos{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 65px;
+}
+.logos img{
+    text-align: center;
+}
+#dribble{
+    height: 100px;
+}
+#amazon{
+    height: 100px;
+}
+#hub{
+    height: 100px;
+}
+#no{
+    height: 100px;
+}
+#net{
+height: 100px;
+}
+#zoom{
+    height: 50px;
+}
